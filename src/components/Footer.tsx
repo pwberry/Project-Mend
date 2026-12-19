@@ -28,8 +28,43 @@ const Footer = () => {
   return (
     <footer className="bg-muted mt-auto">
       <div className="container mx-auto px-4 py-8">
-        <section aria-label="Newsletter sign-up" className="max-w-2xl mx-auto mb-10">
-          <div className="bg-white text-foreground rounded-lg border border-border px-4 py-6 sm:p-8">
+        <section aria-label="Newsletter sign-up" className="max-w-xl mx-auto mb-8">
+          <style>{`
+            /* Compact only the Constant Contact newsletter widget. */
+            [aria-label="Newsletter sign-up"] #ctct_form_0 {
+              padding: 12px !important;
+            }
+            [aria-label="Newsletter sign-up"] #ctct_form_0 h2 {
+              font-size: 22px !important;
+              line-height: 1.3 !important;
+              margin: 0 0 8px !important;
+            }
+            [aria-label="Newsletter sign-up"] #ctct_form_0 p {
+              margin-bottom: 12px !important;
+            }
+            [aria-label="Newsletter sign-up"] #ctct_form_0 input:not([type="hidden"]) {
+              min-height: 40px;
+              box-sizing: border-box;
+            }
+            [aria-label="Newsletter sign-up"] #email_address_field_0,
+            [aria-label="Newsletter sign-up"] #first_name_field_0,
+            [aria-label="Newsletter sign-up"] #last_name_field_0 {
+              margin-bottom: 12px !important;
+            }
+            @media (min-width: 640px) {
+              [aria-label="Newsletter sign-up"] #first_name_field_0,
+              [aria-label="Newsletter sign-up"] #last_name_field_0 {
+                display: inline-block !important;
+                width: calc(50% - 6px) !important;
+                vertical-align: top;
+                box-sizing: border-box;
+              }
+              [aria-label="Newsletter sign-up"] #first_name_field_0 {
+                margin-right: 12px !important;
+              }
+            }
+          `}</style>
+          <div className="bg-white text-foreground rounded-lg border border-border p-2 sm:p-3">
             <div
               className="ctct-inline-form"
               data-form-id="2030bb1a-ac75-43d4-ad3b-9a39640fd303"
