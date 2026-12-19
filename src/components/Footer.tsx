@@ -25,6 +25,46 @@ const Footer = () => {
     document.body.appendChild(script);
   }, []);
 
+  useEffect(() => {
+    // Constant Contact supplies plain text; format the publication titles
+    // once its asynchronously loaded description appears in the widget.
+    const widget = document.querySelector(
+      '[aria-label="Newsletter sign-up"] .ctct-inline-form',
+    );
+    if (!widget) return;
+
+    const formatTitles = () => {
+      const walker = document.createTreeWalker(widget, NodeFilter.SHOW_TEXT);
+      let node: Node | null;
+      while ((node = walker.nextNode())) {
+        const text = node.textContent ?? "";
+        const phrase = "the journal Mend, our podcast Mend Fences";
+        const start = text.indexOf(phrase);
+        if (start === -1 || !node.parentNode) continue;
+
+        const journal = document.createElement("em");
+        journal.textContent = "Mend";
+        const podcast = document.createElement("em");
+        podcast.textContent = "Mend Fences";
+        const replacement = document.createDocumentFragment();
+        replacement.append(
+          text.slice(0, start) + "the journal ",
+          journal,
+          ", our podcast ",
+          podcast,
+          text.slice(start + phrase.length),
+        );
+        node.parentNode.replaceChild(replacement, node);
+        return;
+      }
+    };
+
+    const observer = new MutationObserver(formatTitles);
+    observer.observe(widget, { childList: true, subtree: true, characterData: true });
+    formatTitles();
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <footer className="bg-muted mt-auto">
       <div className="container mx-auto px-4 py-8">
