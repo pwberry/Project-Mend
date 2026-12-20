@@ -1,5 +1,6 @@
 import { Calendar, ExternalLink, Music, Podcast, Headphones } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import InstagramNews from "@/components/InstagramNews";
 
 import mendFencesArtImage from "@/assets/news/mend_fences_art.png";
 import projectMendLaunchImage from "@/assets/news/project_mend_launch.png";
@@ -500,6 +501,7 @@ const News = () => {
     <div className="min-h-screen bg-background">
       <div className="container mx-auto px-4 md:px-6 py-12">
         <div className="max-w-7xl mx-auto space-y-10">
+          <InstagramNews />
           {featuredArticles.map((article) => (
             <article
               key={article.id}

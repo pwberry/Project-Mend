@@ -1,0 +1,51 @@
+name: Sync future Project Mend Instagram news
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: project-mend-instagram-news
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: ${{ github.ref == 'refs/heads/main' && vars.INSTAGRAM_NEWS_START_AT != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Test importer
+        run: node --test scripts/instagram-news.test.mjs
+      - name: Import newly published posts
+        id: import
+        continue-on-error: true
+        run: node scripts/instagram-news.mjs
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_IG_USER_ID: ${{ vars.META_IG_USER_ID }}
+          META_LOGIN_MODE: ${{ vars.META_LOGIN_MODE }}
+          META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
+          INSTAGRAM_NEWS_START_AT: ${{ vars.INSTAGRAM_NEWS_START_AT }}
+          LINKTREE_BASELINE_ID: ${{ vars.LINKTREE_BASELINE_ID }}
+      - name: Save complete new posts
+        run: |
+          git add src/data/instagram-news public/instagram-news
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish new Project Mend Instagram news"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Report unresolved imports
+        if: steps.import.outcome == 'failure'
+        run: |
+          echo "::error::An Instagram post could not be safely imported. See the import step; no guessed Linktree destination was published."
+          exit 1
