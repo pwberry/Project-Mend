@@ -137,7 +137,7 @@ Project Mend is a grassroots, multimodal, open-access archive that amplifies the
           {/* Contact Information */}
           <div className="mt-12 pt-8 border-t border-border">
             <div className="text-foreground/90 leading-relaxed">
-              <p className="font-semibold">Patrick W. Berry</p>
+              <p className="font-semibold"><a href="https://patrickwberry.com/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Patrick W. Berry</a></p>
               <p>Associate Professor</p>
               <p>Writing and Rhetoric</p>
               <p>239 HB Crouse Hall</p>
