@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   sync:
-    if: ${{ vars.INSTAGRAM_NEWS_START_AT != '' }}
+    if: ${{ github.ref == 'refs/heads/main' && vars.INSTAGRAM_NEWS_START_AT != '' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
