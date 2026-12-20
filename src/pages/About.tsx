@@ -108,7 +108,19 @@ Project Mend is a grassroots, multimodal, open-access archive that amplifies the
             </p>
                         
             <p>
-              Project Mend is made possible through collaboration with the Center for Community Alternatives and through an HNY Post-Incarceration Humanities Partnership, which is generously supported by the Mellon Foundation and the CNY Humanities Corridor. Additionally, the project has been supported at Syracuse University by the Engaged Humanities Network, the Humanities Center, the SOURCE, Syracuse University Libraries, and the Department of Writing Studies, Rhetoric, and Composition.
+              Project Mend is made possible through collaboration with the{" "}
+              <a href="https://communityalternatives.org/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Center for Community Alternatives</a>{" "}
+              and through a{" "}
+              <a href="https://www.humanitiesny.org/news-stories/uncategorized/post-incarceration-humanities-partnership-grant" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Humanities New York Post-Incarceration Humanities Partnership</a>, generously supported by the{" "}
+              <a href="https://www.mellon.org/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Mellon Foundation</a>{" "}
+              and the{" "}
+              <a href="https://www.cnycorridor.net/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Central New York Humanities Corridor</a>. At Syracuse University, the project has also received support from the{" "}
+              <a href="https://artsandsciences.syracuse.edu/engaged-humanities/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Engaged Humanities Network</a>, the{" "}
+              <a href="https://humcenter.syr.edu/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Humanities Center</a>, the{" "}
+              <a href="https://lendercenter.syr.edu/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Lender Center for Social Justice</a>, the{" "}
+              <a href="https://undergraduateresearch.syracuse.edu/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">SOURCE</a>,{" "}
+              <a href="https://library.syracuse.edu/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Syracuse University Libraries</a>, and the{" "}
+              <a href="https://artsandsciences.syracuse.edu/writing-studies-rhetoric-and-composition/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Department of Writing Studies, Rhetoric, and Composition</a>.
             </p>
 
             <p>
