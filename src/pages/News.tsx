@@ -65,6 +65,21 @@ interface Article {
 
 const articles: Article[] = [
   {
+    id: "21",
+    title: "Patrick W. Berry on The Big Rhetorical Podcast",
+    titleHtml: "Patrick W. Berry on <em>The Big Rhetorical Podcast</em>",
+    date: "December 15, 2026",
+    category: "In The Media",
+    excerpt: "Patrick W. Berry joins host Charles Woods for episode 213 of <em>The Big Rhetorical Podcast</em>.",
+    content: "Patrick W. Berry joins host Charles Woods for episode 213 of <em>The Big Rhetorical Podcast</em>.\n\nCreated and hosted by Dr. Woods, the academic podcast features conversations with established and emerging scholars in rhetoric, composition, technical communication, and related fields.",
+    slug: "patrick-berry-big-rhetorical-podcast",
+    featured: true,
+    image: bigRhetoricalPodcast,
+    imageAlt: "The Big Rhetorical Podcast logo with a microphone.",
+    externalLink: "https://pod.link/1476496174",
+    externalLinkLabel: "Listen to The Big Rhetorical Podcast",
+  },
+  {
     id: "22",
     title: "Mend Fences: Aggrieved—How Prisons Suppress Reading and Writing",
     titleHtml: "<em>Mend Fences</em>: Aggrieved—How Prisons Suppress Reading and Writing",
@@ -361,21 +376,6 @@ The first episode of <em>Mend Fences</em> was inspired by Rebekah Nilsen’s “
     image: johnnyMoiraImage,
     externalLink:
       "https://artsandsciences.syracuse.edu/writing-studies-rhetoric-and-composition/news/is-writing-enough/",
-  },
-  {
-    id: "21",
-    title: "Patrick W. Berry on The Big Rhetorical Podcast",
-    titleHtml: "Patrick W. Berry on <em>The Big Rhetorical Podcast</em>",
-    date: "December 15, 2025",
-    category: "In The Media",
-    excerpt: "Patrick W. Berry joins host Charles Woods for episode 213 of <em>The Big Rhetorical Podcast</em>.",
-    content: "Patrick W. Berry joins host Charles Woods for episode 213 of <em>The Big Rhetorical Podcast</em>.\n\nCreated and hosted by Dr. Woods, the academic podcast features conversations with established and emerging scholars in rhetoric, composition, technical communication, and related fields.",
-    slug: "patrick-berry-big-rhetorical-podcast",
-    featured: true,
-    image: bigRhetoricalPodcast,
-    imageAlt: "The Big Rhetorical Podcast logo with a microphone.",
-    externalLink: "https://pod.link/1476496174",
-    externalLinkLabel: "Listen to The Big Rhetorical Podcast",
   },
   {
     id: "11",
