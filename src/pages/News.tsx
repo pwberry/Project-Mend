@@ -35,6 +35,8 @@ import nytCelebration from "@/assets/news/instagram-aug29-1.jpg";
 import suPrize from "@/assets/news/instagram-syracuse-prize-2.jpg";
 import wsyrPrize from "@/assets/news/instagram-syracuse-prize.jpg";
 
+import berryLeadershipImage from "@/assets/news/berry-leadership.webp";
+
 interface Article {
   id: string;
   title: string;
@@ -214,8 +216,8 @@ const articles: Article[] = [
     content: "Project Mend founder Patrick W. Berry is featured in a Syracuse.com leadership interview by M. Morelli. Berry reflects on creating spaces where people impacted by incarceration can share their experiences and creative work, following his recognition as the inaugural recipient of the Syracuse Prize.",
     slug: "berry-on-leadership",
     featured: true,
-    image: berryImage,
-    imageAlt: "Patrick W. Berry",
+    image: berryLeadershipImage,
+    imageAlt: "Patrick W. Berry holding a Difference Maker T-shirt",
     externalLink: "https://www.syracuse.com/business/2026/06/project-mends-patrick-w-berry-on-leadership-try-to-see-the-good-in-people.html",
   },
   {
