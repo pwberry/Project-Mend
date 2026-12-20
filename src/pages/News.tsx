@@ -13,7 +13,6 @@ import whenIThinkOfFreedomImage from "@/assets/news/when_i_think_of_freedom.jpg"
 import centralCurrentImage from "@/assets/news/central_current.jpg";
 import prisonAndTimeImage from "@/assets/news/prison_and_time.png";
 import marionTroyLaunchImage from "@/assets/news/marion_troy_launch.jpg";
-import berryImage from "@/assets/news/berry_headshot2.png";
 import groupImage from "@/assets/news/group_edited.png";
 import folcsImage from "@/assets/news/folcs.png";
 import nytImage from "@/assets/news/wade_bode_nyt.png";
@@ -291,21 +290,6 @@ const articles: Article[] = [
     image: groupImage,
     externalLink:
       "https://artsandsciences.syracuse.edu/news-all/news-2026/finding-purpose-in-writing",
-  },
-  {
-    id: "16",
-    title: "Patrick W. Berry Named Finalist for the Syracuse Prize",
-    date: "April 22, 2026",
-    category: "In The Media",
-    excerpt:
-      "Patrick W. Berry is named a finalist for the inaugural Syracuse Prize from CNY Arts. Read story by Ella Chan.",
-    content:
-      "Patrick W. Berry is named a finalist for the inaugural Syracuse Prize from CNY Arts. Read story by Ella Chan.",
-    slug: "patrick-berry-syracuse-prize-finalist",
-    featured: true,
-    image: berryImage,
-    externalLink:
-      "https://www.syracuse.com/entertainment/2026/04/10000-syracuse-prize-on-the-line-cny-arts-announces-5-finalists.html",
   },
   {
     id: "15",
