@@ -55,7 +55,7 @@ const Submit = () => {
                 <h3 className="text-xl font-medium text-foreground mb-3">Electronic submissions:</h3>
                 <p className="text-muted-foreground ml-4">
                   Use the link below or email your work to{" "}
-                  <a href="mailto:mend@project-mend.net.com" className="text-primary hover:underline">
+                  <a href="mailto:mend@project-mend.net" className="text-primary hover:underline">
                     mend@project-mend.net
                   </a>
                   .
