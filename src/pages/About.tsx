@@ -108,13 +108,13 @@ Project Mend is a grassroots, multimodal, open-access archive that amplifies the
             </p>
                         
             <p>
-              Project Mend is made possible through collaboration with the{" "}
-              <a href="https://communityalternatives.org/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Center for Community Alternatives</a>{" "}
-              and through a{" "}
-              <a href="https://www.humanitiesny.org/news-stories/uncategorized/post-incarceration-humanities-partnership-grant" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Humanities New York Post-Incarceration Humanities Partnership</a>, generously supported by the{" "}
-              <a href="https://www.mellon.org/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Mellon Foundation</a>{" "}
-              and the{" "}
-              <a href="https://www.cnycorridor.net/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Central New York Humanities Corridor</a>. At Syracuse University, the project has also received support from the{" "}
+              <a href="https://project-mend.net/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Project Mend</a> is made possible through collaboration with the{" "}
+              <a href="https://www.communityalternatives.org/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Center for Community Alternatives</a>{" "}
+              and through{" "}
+              <a href="https://www.humanitiesny.org/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">a Humanities New York Post-Incarceration Humanities Partnership</a>, generously supported by the{" "}
+              <a href="https://www.mellon.org/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Mellon Foundation</a>, the{" "}
+              <a href="https://www.cnycorridor.net/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Central New York Humanities Corridor</a>, and{" "}
+              <a href="https://cnyarts.org/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">CNY Arts</a>. At Syracuse University, the project has also received support from the{" "}
               <a href="https://artsandsciences.syracuse.edu/engaged-humanities/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Engaged Humanities Network</a>, the{" "}
               <a href="https://humcenter.syr.edu/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Humanities Center</a>, the{" "}
               <a href="https://lendercenter.syr.edu/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-light transition-colors underline">Lender Center for Social Justice</a>, the{" "}
