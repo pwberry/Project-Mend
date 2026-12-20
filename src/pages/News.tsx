@@ -20,6 +20,21 @@ import nytImage from "@/assets/news/wade_bode_nyt.png";
 import berryTroyWaerImage from "@/assets/news/berry_troy_waer.png";
 import waerInterviewAudio from "@/assets/news/PROJECT MEND AUG 31 2026 WAER NEWS.wav";
 
+import bigRhetoricalPodcast from "@/assets/news/instagram-big-rhetorical-podcast.png";
+import aggrievedPodcast from "@/assets/news/instagram-nov26-cropped.jpg";
+import jackSourceExpo from "@/assets/news/instagram-nov17-1.jpg";
+import roryDavis from "@/assets/news/instagram-sep28-1.jpg";
+import roryDavis2 from "@/assets/news/instagram-sep28-2.jpg";
+import editorialYear from "@/assets/news/instagram-sep21-1.jpg";
+import editorialYear2 from "@/assets/news/instagram-sep21-2.jpg";
+import lenderFellowship from "@/assets/news/instagram-sep14-1.jpg";
+import freedomPodcast from "@/assets/news/instagram-sep11-1.jpg";
+import artisticNoise from "@/assets/news/instagram-aug31-1.jpg";
+import artisticNoise2 from "@/assets/news/instagram-aug31-2.jpg";
+import nytCelebration from "@/assets/news/instagram-aug29-1.jpg";
+import suPrize from "@/assets/news/instagram-syracuse-prize-2.jpg";
+import wsyrPrize from "@/assets/news/instagram-syracuse-prize.jpg";
+
 interface Article {
   id: string;
   title: string;
@@ -33,6 +48,11 @@ interface Article {
   excerpt: string;
   content: string;
   image?: string;
+  imageAlt?: string;
+  extraImages?: { src: string; alt: string }[];
+  imageCredit?: string;
+  titleHtml?: string;
+  externalLinkLabel?: string;
   slug: string;
   featured: boolean;
   externalLink?: string;
@@ -44,6 +64,90 @@ interface Article {
 }
 
 const articles: Article[] = [
+  {
+    id: "22",
+    title: "Mend Fences: Aggrieved—How Prisons Suppress Reading and Writing",
+    titleHtml: "<em>Mend Fences</em>: Aggrieved—How Prisons Suppress Reading and Writing",
+    date: "November 26, 2026",
+    category: "Our News",
+    excerpt: "A new episode of <em>Mend Fences</em>, the Project Mend podcast, features formerly incarcerated author and organizer Stevie Wilson and Dr. Moira Marquis, a scholar of carceral censorship.",
+    content: "A new episode of <em>Mend Fences</em>, the Project Mend podcast, features formerly incarcerated author and organizer Stevie Wilson and Dr. Moira Marquis, a scholar of carceral censorship.\n\nIn “Aggrieved: How Prisons Suppress Reading and Writing,” Wilson and Marquis explore how prisons restrict freedom of expression and how the appeals process can reinforce censorship rather than protect First Amendment rights. Their conversation invites us to think critically about censorship, literacy, freedom, and justice.\n\n<em>Mend Fences</em> is available on major podcast platforms.\n\nThank you to the students in WRT 302: Emerging Media and Public Impact, an Engaged Course at Syracuse University, who helped edit this podcast.",
+    slug: "mend-fences-aggrieved",
+    featured: true,
+    image: aggrievedPodcast,
+    imageAlt: "Announcement graphic for the Aggrieved episode of Mend Fences",
+    imageCredit: "Art: Evan Bode",
+    externalLink: "https://pod.link/1884876834",
+    externalLinkLabel: "Listen to Mend Fences",
+  },
+  {
+    id: "23",
+    title: "Project Mend Intern Presents Art Against Incarceration",
+    titleHtml: "Project Mend Intern Presents <em>Art Against Incarceration</em>",
+    date: "November 17, 2026",
+    category: "Our News",
+    excerpt: "Congratulations to Project Mend intern Jack VanBeveren on presenting his research project, <em>Art Against Incarceration</em>, at Syracuse University’s SOURCE Fall Expo.",
+    content: "Congratulations to Project Mend intern Jack VanBeveren on presenting his research project, <em>Art Against Incarceration</em>, at Syracuse University’s SOURCE Fall Expo.\n\nAt the intersection of visual art, activism, and the criminal legal system, Jack’s research examines how artists use creative expression to challenge mass incarceration and advocate for change. We are proud to celebrate his work.",
+    slug: "jack-vanbeveren-art-against-incarceration",
+    featured: true,
+    image: jackSourceExpo,
+    imageAlt: "Jack VanBeveren’s SOURCE Fall Expo research presentation",
+  },
+  {
+    id: "24",
+    title: "Rory Davis Shares Original Poetry with Project Mend",
+    date: "September 28, 2026",
+    category: "Our News",
+    excerpt: "This week, Project Mend had the opportunity to hear from voices within our community, including Rory Davis, who shared her original poetry with our team.",
+    content: "This week, Project Mend had the opportunity to hear from voices within our community, including Rory Davis, who shared her original poetry with our team.\n\nWe are grateful to everyone who continues to contribute their experiences and perspectives to Project Mend, and we look forward to continuing these conversations throughout the year.",
+    slug: "rory-davis-poetry",
+    featured: true,
+    image: roryDavis,
+    imageAlt: "Rory Davis during a visit to Project Mend",
+    extraImages: [{src: roryDavis2, alt: "A second photograph from Rory Davis’s visit to Project Mend"}],
+  },
+  {
+    id: "25",
+    title: "Project Mend Begins a New Editorial Year",
+    date: "September 21, 2026",
+    category: "Our News",
+    excerpt: "Project Mend’s editorial team came together for its first meeting of the new editorial year to review submissions, share ideas, and look ahead to the next issue of <em>Mend</em>.",
+    content: "Project Mend’s editorial team came together for its first meeting of the new editorial year to review submissions, share ideas, and look ahead to the next issue of <em>Mend</em>.\n\nWe are excited for another year of storytelling and collaboration.",
+    slug: "new-editorial-year-2026",
+    featured: true,
+    image: editorialYear,
+    imageAlt: "Materials at the first Project Mend editorial meeting",
+    extraImages: [{src: editorialYear2, alt: "A photograph from the Project Mend editorial meeting"}],
+  },
+  {
+    id: "26",
+    title: "Project Mend and the Lender Center for Social Justice",
+    date: "September 14, 2026",
+    category: "Our News",
+    excerpt: "The 2026–28 Lender Student Fellowship invites Syracuse University students from any discipline to explore how storytelling, publishing, multimedia, and the humanities can contribute to social justice.",
+    content: "The 2026–28 Lender Student Fellowship invites Syracuse University students from any discipline to explore how storytelling, publishing, multimedia, and the humanities can contribute to social justice.\n\nIn partnership with Project Mend, fellows will collaborate with community editors on writing, podcasting, multimedia production, community publishing, and public dialogue around incarceration.\n\nAn information session was announced for September 16 in Bowne Hall.",
+    slug: "project-mend-lender-center-fellowship",
+    featured: true,
+    image: lenderFellowship,
+    imageAlt: "Announcement of the 2026–28 Lender Student Fellowship information session",
+    externalLink: "https://lendercenter.syr.edu/",
+    externalLinkLabel: "Lender Center for Social Justice",
+  },
+  {
+    id: "27",
+    title: "Mend Fences: When I Think of Freedom…",
+    titleHtml: "<em>Mend Fences</em>: When I Think of Freedom…",
+    date: "September 11, 2026",
+    category: "Our News",
+    excerpt: "The second episode of <em>Mend Fences</em>, “When I Think of Freedom…,” is inspired by Marvin Wade’s essay “Getting Over the Mountain,” published in the 2023 issue of <em>Mend</em>.",
+    content: "The second episode of <em>Mend Fences</em>, “When I Think of Freedom…,” is inspired by Marvin Wade’s essay “Getting Over the Mountain,” published in the 2023 issue of <em>Mend</em>.\n\nAfter spending 25 years in prison, Wade reflects on his journey toward freedom and what it means to rebuild a life after incarceration. His story invites us to think differently about justice, freedom, and the mountains people face.",
+    slug: "mend-fences-when-i-think-of-freedom",
+    featured: true,
+    image: freedomPodcast,
+    imageAlt: "Announcement graphic for When I Think of Freedom, the second episode of Mend Fences",
+    externalLink: "https://pod.link/1884876834",
+    externalLinkLabel: "Listen to Mend Fences",
+  },
   {
     id: "20",
     title: "Project Mend speaks with WAER",
@@ -59,6 +163,61 @@ const articles: Article[] = [
     audioLink: waerInterviewAudio,
   },
   {
+    id: "28",
+    title: "Project Mend Visits Artistic Noise",
+    date: "August 31, 2026",
+    category: "Our News",
+    excerpt: "Project Mend had the opportunity to visit a pop-up workshop hosted by Artistic Noise and Youth First Justice Co, celebrating the creativity and leadership of young people impacted by incarceration.",
+    content: "Project Mend had the opportunity to visit a pop-up workshop hosted by Artistic Noise and Youth First Justice Co, celebrating the creativity and leadership of young people impacted by incarceration.\n\nWe saw the work of the authors of <em>No Kids In Prison</em> magazine and witnessed how art and storytelling can shape conversations around incarceration and justice. Thank you to the artists, organizers, and writers whose work makes this possible.",
+    slug: "project-mend-artistic-noise",
+    featured: true,
+    image: artisticNoise,
+    imageAlt: "Photograph from the Artistic Noise and Youth First Justice Co pop-up workshop",
+    extraImages: [{src: artisticNoise2, alt: "A second photograph from the Artistic Noise and Youth First Justice Co workshop"}],
+  },
+  {
+    id: "29",
+    title: "Celebrating Prison and Time at The New York Times",
+    titleHtml: "Celebrating <em>Prison and Time</em> at The New York Times",
+    date: "August 29, 2026",
+    category: "Our News",
+    excerpt: "Marvin Wade and Evan Bode visited The New York Times to celebrate their film <em>Prison and Time</em>, created in collaboration with Project Mend.",
+    content: "Marvin Wade and Evan Bode visited The New York Times to celebrate their film <em>Prison and Time</em>, created in collaboration with Project Mend.\n\nThe animated film, selected as a New York Times Op-Doc in May 2026, draws on Wade’s reflections on incarceration and time. Congratulations to Marvin and Evan on their remarkable collaboration.",
+    slug: "celebrating-prison-and-time-nyt",
+    featured: true,
+    image: nytCelebration,
+    imageAlt: "Marvin Wade and Evan Bode at The New York Times",
+    externalLink: "https://www.nytimes.com/2026/05/27/opinion/america-incarceration-prison-time-film.html",
+    externalLinkLabel: "Watch the film",
+  },
+  {
+    id: "30",
+    title: "Patrick W. Berry on Leadership: Try to See the Good in People",
+    date: "June 17, 2026",
+    category: "In The Media",
+    excerpt: "Project Mend founder Patrick W. Berry is featured in a Syracuse.com leadership interview by M. Morelli. Berry reflects on creating spaces where people impacted by incarceration can share their experiences and creative work, following his recognition as the inaugural recipient of the Syracuse Prize.",
+    content: "Project Mend founder Patrick W. Berry is featured in a Syracuse.com leadership interview by M. Morelli. Berry reflects on creating spaces where people impacted by incarceration can share their experiences and creative work, following his recognition as the inaugural recipient of the Syracuse Prize.",
+    slug: "berry-on-leadership",
+    featured: true,
+    image: berryImage,
+    imageAlt: "Patrick W. Berry",
+    externalLink: "https://www.syracuse.com/business/2026/06/project-mends-patrick-w-berry-on-leadership-try-to-see-the-good-in-people.html",
+  },
+  {
+    id: "31",
+    title: "Syracuse University Recognizes Project Mend’s Community-Engaged Writing Initiative",
+    date: "May 28, 2026",
+    category: "Awards and Recognitions",
+    excerpt: "In Syracuse University Today, Dan Bernardi highlights Patrick W. Berry’s receipt of the inaugural $10,000 Syracuse Prize from CNY Arts in recognition of Project Mend.",
+    content: "In Syracuse University Today, Dan Bernardi highlights Patrick W. Berry’s receipt of the inaugural $10,000 Syracuse Prize from CNY Arts in recognition of Project Mend.\n\nThe article explores the initiative’s paid publishing apprenticeships, the fourth issue of <em>Mend</em>, its experiential learning opportunities for Syracuse University students, and its expanding multimedia work.",
+    slug: "syracuse-university-recognizes-project-mend",
+    featured: true,
+    image: suPrize,
+    imageAlt: "CNY Arts graphic featuring members of Project Mend and a description of the initiative.",
+    imageCredit: "Graphic: CNY Arts",
+    externalLink: "https://news.syr.edu/2026/05/28/as-professor-recognized-for-community-engaged-writing-initiative/",
+  },
+  {
     id: "19",
     title: "Befriending Time Changed My Life",
     date: "May 27, 2026",
@@ -72,6 +231,20 @@ const articles: Article[] = [
     image: nytImage,
     externalLink:
       "https://www.nytimes.com/2026/05/27/opinion/america-incarceration-prison-time-film.html?smid=fb-nytopinion&smtyp=cur&fbclid=IwY2xjawSKqGBleHRuA2FlbQIxMQBicmlkETE1ZVVnWHdmZkdvVUhYbk5pc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHnDyK-2oIm5zGimhx0E4h1_v5vA3M6XVejLhVeWg7MVt2t1oKzK6onKCmSdw_aem_n-OxChXRliwTpTJjGEwf0g",
+  },
+  {
+    id: "32",
+    title: "NewsChannel 9 Features Project Mend and the Inaugural Syracuse Prize",
+    date: "May 16, 2026",
+    category: "In The Media",
+    excerpt: "Thank you to Quinn Youngs and Tim Fox of NewsChannel 9 for highlighting Patrick W. Berry’s receipt of the inaugural Syracuse Prize from CNY Arts.",
+    content: "Thank you to Quinn Youngs and Tim Fox of NewsChannel 9 for highlighting Patrick W. Berry’s receipt of the inaugural Syracuse Prize from CNY Arts.\n\nThe story celebrates Project Mend’s work with incarcerated and formerly incarcerated writers and artists, including its literary journal, podcast, and film collaboration.",
+    slug: "newschannel-9-syracuse-prize",
+    featured: true,
+    image: wsyrPrize,
+    imageAlt: "CNY Arts graphic announcing Patrick W. Berry as the first Syracuse Prize winner.",
+    imageCredit: "Graphic: CNY Arts",
+    externalLink: "https://www.localsyr.com/community/tell-me-something-good/syracuse-professor-patick-berry-syracuse-prize/",
   },
   {
     id: "18",
@@ -188,6 +361,21 @@ The first episode of <em>Mend Fences</em> was inspired by Rebekah Nilsen’s “
     image: johnnyMoiraImage,
     externalLink:
       "https://artsandsciences.syracuse.edu/writing-studies-rhetoric-and-composition/news/is-writing-enough/",
+  },
+  {
+    id: "21",
+    title: "Patrick W. Berry on The Big Rhetorical Podcast",
+    titleHtml: "Patrick W. Berry on <em>The Big Rhetorical Podcast</em>",
+    date: "December 15, 2025",
+    category: "In The Media",
+    excerpt: "Patrick W. Berry joins host Charles Woods for episode 213 of <em>The Big Rhetorical Podcast</em>.",
+    content: "Patrick W. Berry joins host Charles Woods for episode 213 of <em>The Big Rhetorical Podcast</em>.\n\nCreated and hosted by Dr. Woods, the academic podcast features conversations with established and emerging scholars in rhetoric, composition, technical communication, and related fields.",
+    slug: "patrick-berry-big-rhetorical-podcast",
+    featured: true,
+    image: bigRhetoricalPodcast,
+    imageAlt: "The Big Rhetorical Podcast logo with a microphone.",
+    externalLink: "https://pod.link/1476496174",
+    externalLinkLabel: "Listen to The Big Rhetorical Podcast",
   },
   {
     id: "11",
@@ -332,13 +520,21 @@ const News = () => {
               key={article.id}
               className="grid grid-cols-1 lg:grid-cols-2 gap-8 border-b pb-10"
             >
-              <div className="flex justify-center">
-                {article.image && (
-                  <img
-                    src={article.image}
-                    alt={article.title}
-                    className="max-w-xl w-full object-contain"
-                  />
+              <div className="flex flex-col items-center gap-2">
+                <div className={article.extraImages?.length ? "grid grid-cols-2 gap-3 items-start w-full max-w-xl" : "flex justify-center w-full"}>
+                  {article.image && (
+                    <img
+                      src={article.image}
+                      alt={article.imageAlt || article.title}
+                      className="max-w-xl w-full object-contain"
+                    />
+                  )}
+                  {article.extraImages?.map((image) => (
+                    <img key={image.src} src={image.src} alt={image.alt} className="w-full object-contain" />
+                  ))}
+                </div>
+                {article.imageCredit && (
+                  <p className="w-full max-w-xl text-xs text-muted-foreground">{article.imageCredit}</p>
                 )}
               </div>
 
@@ -349,7 +545,7 @@ const News = () => {
                 </div>
 
                 <h3 className="text-2xl font-bold mb-4">
-                  {article.title}
+                  {article.titleHtml ? <span dangerouslySetInnerHTML={{ __html: article.titleHtml }} /> : article.title}
                 </h3>
 
                 {article.id === "12" ? (
@@ -497,7 +693,7 @@ const News = () => {
                         )
                       }
                     >
-                      Read More
+                      {article.externalLinkLabel || "Read More"}
                       <ExternalLink
                         size={16}
                         className="ml-2"
