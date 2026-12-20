@@ -106,6 +106,13 @@ const Submit = () => {
                 <span>Audio files should be submitted as .mp3.</span>
               </li>
             </ul>
+
+            <div className="mt-6">
+              <h3 className="text-xl font-medium text-foreground mb-3">Use of Generative AI</h3>
+              <p className="text-foreground leading-relaxed">
+                We recognize that generative AI is increasingly becoming part of our composing practices. However, in keeping with Project Mend’s commitment to amplifying human voices and lived experiences, we require that all submissions be primarily human-generated. While AI may be used to support the creative process, the work should reflect the author’s or artist’s own ideas, experiences, and creative expression.
+              </p>
+            </div>
           </div>
 
           {/* CTA */}
