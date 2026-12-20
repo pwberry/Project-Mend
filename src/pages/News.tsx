@@ -32,7 +32,7 @@ import freedomPodcast from "@/assets/news/instagram-sep11-1.jpg";
 import artisticNoise from "@/assets/news/instagram-aug31-1.jpg";
 import artisticNoise2 from "@/assets/news/instagram-aug31-2.jpg";
 import nytCelebration from "@/assets/news/instagram-aug29-1.jpg";
-import suPrize from "@/assets/news/instagram-syracuse-prize-2.jpg";
+import suPrizeTeamImage from "@/assets/news/syracuse-prize-team.webp";
 import wsyrPrize from "@/assets/news/instagram-syracuse-prize.jpg";
 
 import berryLeadershipImage from "@/assets/news/berry-leadership.webp";
@@ -229,9 +229,8 @@ const articles: Article[] = [
     content: "In Syracuse University Today, Dan Bernardi highlights Patrick W. Berry’s receipt of the inaugural $10,000 Syracuse Prize from CNY Arts in recognition of Project Mend.\n\nThe article explores the initiative’s paid publishing apprenticeships, the fourth issue of <em>Mend</em>, its experiential learning opportunities for Syracuse University students, and its expanding multimedia work.",
     slug: "syracuse-university-recognizes-project-mend",
     featured: true,
-    image: suPrize,
-    imageAlt: "CNY Arts graphic featuring members of Project Mend and a description of the initiative.",
-    imageCredit: "Graphic: CNY Arts",
+    image: suPrizeTeamImage,
+    imageAlt: "Patrick W. Berry with members of the Project Mend team at the Syracuse Prize recognition ceremony",
     externalLink: "https://news.syr.edu/2026/05/28/as-professor-recognized-for-community-engaged-writing-initiative/",
   },
   {
